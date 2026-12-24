@@ -62,6 +62,10 @@
     "0.505": {
       "date": "2026-12-21",
       "summary": "Pauses advice when a revealed hero is unreadable, shows the active ranking model and keeps obsolete statistics out of recommendations."
+    },
+    "0.507": {
+      "date": "2026-12-24",
+      "summary": "Fixes first-time draft advice for the expanded hero roster. Verifies missed statistical updates and keeps your saved settings."
     }
   }
 }
