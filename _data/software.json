@@ -66,6 +66,10 @@
     "0.507": {
       "date": "2026-12-24",
       "summary": "Fixes first-time draft advice for the expanded hero roster. Verifies missed statistical updates and keeps your saved settings."
+    },
+    "0.508": {
+      "date": "2026-12-25",
+      "summary": "Draft advice now explains why a hero fits your team, who they pair well with and which opponents to watch for. The dashboard and overlay use plain language without score decimals."
     }
   }
 }
