@@ -70,6 +70,10 @@
     "0.508": {
       "date": "2026-12-25",
       "summary": "Draft advice now explains why a hero fits your team, who they pair well with and which opponents to watch for. The dashboard and overlay use plain language without score decimals."
+    },
+    "0.509": {
+      "date": "2026-12-26",
+      "summary": "Draft advice now groups teammates and opponents, keeps relevant matchups in view and explains likely lanes. You can follow a selected hero as the draft changes while they remain on the shortlist."
     }
   }
 }
